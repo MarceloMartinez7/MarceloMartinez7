@@ -1,15 +1,20 @@
+
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:06b6d4&height=200&section=header&text=BUILD.%20CREATE.%20SOLVE.&fontSize=40&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%"/>
 
 # 👨‍💻 Marcelo Martínez
 
-### `Information Systems Engineering Student` · `Frontend Developer` · `Backend Enthusiast`
+### Information Systems Engineer · Web Developer · Technology Enthusiast
+
+**UNAN-Managua | Class of 2026 | Nicaragua 🇳🇮**
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=marcelomartinez7&label=Profile%20Views&color=00e5ff&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/marcelomartinez7?label=Followers&style=for-the-badge&color=7c3aed" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:06b6d4&height=220&section=header&text=BUILD.%20CREATE.%20SOLVE.&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%"/>
+**Open to Junior Developer & Software Engineering Opportunities**
 
 </div>
 
@@ -17,21 +22,42 @@
 
 ## ⚡ About Me
 
+I'm an **Information Systems Engineer**, graduated from **UNAN-Managua in 2026**, passionate about software development, technology and solving real-world problems.
+
+I enjoy building functional, modern and scalable applications, from intuitive user interfaces to database structures and backend integrations.
+
+Through academic research, independent learning and practical projects, I've gained experience developing web applications and exploring different technologies.
+
+I'm currently focused on expanding my technical knowledge, improving my software engineering skills and pursuing opportunities to grow as a professional developer.
+
 ```javascript
 const marcelo = {
-    location: "Nicaragua 🇳🇮",
-    education: "Information Systems Engineering",
+    location: "Managua, Nicaragua 🇳🇮",
+    profession: "Information Systems Engineer",
+    university: "UNAN-Managua",
+    graduated: 2026,
+
     focus: [
-        "Frontend Development",
-        "Backend Architecture",
+        "Web Development",
+        "Frontend Architecture",
+        "Backend Integration",
         "Database Design",
         "UI/UX"
     ],
+
     currentlyLearning: [
         "Advanced React",
         "Cloud Architecture",
-        "Software Engineering"
+        "AI Agents & Integrations",
+        "Software Engineering Best Practices"
     ],
+
+    openTo: [
+        "Junior Developer Roles",
+        "Software Engineering Opportunities",
+        "Professional Growth"
+    ],
+
     hobbies: [
         "Minecraft",
         "Coffee ☕",
@@ -40,39 +66,35 @@ const marcelo = {
 };
 ```
 
-I enjoy turning ideas into **functional, modern and scalable applications**.
-
-My main interest is building complete solutions, from the interface users see to the database and backend logic working behind the scenes.
-
 ---
 
 ## 🧠 What I Do
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎨 Frontend
+### 🎨 Frontend Development
 
-* React & React Native
-* Responsive interfaces
-* Component architecture
-* UI/UX implementation
-* Modern CSS & Tailwind
-* Vite
+- React & React Native
+- Responsive web applications
+- Reusable component architecture
+- UI/UX implementation
+- Bootstrap & Tailwind CSS
+- Vite
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ Backend & Data
+### ⚙️ Backend & Databases
 
-* Node.js
-* REST APIs
-* Supabase
-* Firebase
-* MySQL
-* Database architecture
-* Authentication & security
+- Node.js
+- REST API integration
+- Supabase & Firebase
+- MySQL
+- Relational database design
+- Authentication & authorization
+- Application security fundamentals
 
 </td>
 </tr>
@@ -90,13 +112,13 @@ My main interest is building complete solutions, from the interface users see to
 
 ### ⚛️ Frameworks & Development
 
-<img src="https://skillicons.dev/icons?i=react,reactnative,nodejs,vite,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,vite,bootstrap,tailwind" />
 
 ### 🗄️ Databases & Cloud
 
 <img src="https://skillicons.dev/icons?i=mysql,supabase,firebase,gcp" />
 
-### 🔧 Tools
+### 🔧 Development Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 
@@ -108,92 +130,116 @@ My main interest is building complete solutions, from the interface users see to
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🏗️ CODINSA NIC
 
-Product catalog platform designed for a construction and hardware business.
+A web-based product catalog platform developed for a hardware and agroindustrial business.
 
-**Stack**
+**Tech Stack**
 
 `React` `Vite` `Supabase` `Bootstrap`
 
-**Features**
+**Key Features**
 
-* Product catalog
-* Categories & brands
-* Promotions
-* Admin dashboard
-* Image storage
-* Authentication
+- Product catalog and search
+- Categories and brands
+- Promotions management
+- Administrative dashboard
+- Product image storage
+- Authentication and access control
+- WhatsApp quotation integration
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🔨 Almacén Torres
 
-Modern hardware store catalog focused on product discovery and quotation through WhatsApp.
+A modern hardware store catalog focused on product discovery and customer quotation requests.
 
-**Stack**
+**Tech Stack**
 
-`React` `Vite` `Supabase`
+`React` `Vite` `Supabase` `Bootstrap`
 
-**Features**
+**Key Features**
 
-* Product catalog
-* Categories
-* Brands
-* Promotions
-* Digital catalogs
-* Admin management
+- Product browsing and filtering
+- Categories and brands
+- Promotions
+- Interactive digital catalogs
+- Administrative management
+- WhatsApp quotation integration
+- Responsive PWA experience
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🏨 Hotel Nuevo Milenio
 
-Digital platform concept for hotel information management.
+A digital platform project focused on hotel information management and improving access to guest information.
 
-**Stack**
+**Tech Stack**
 
 `React` `PWA` `AI`
 
 **Focus**
 
-* Hotel information
-* Room descriptions
-* Services
-* Interactive interface
-* AI information assistant
+- Hotel information
+- Room descriptions
+- Services and amenities
+- Interactive user interface
+- AI information assistant
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💰 Mis Gastos
 
-Personal finance Progressive Web App focused on controlling expenses and budgets.
+A personal finance Progressive Web App designed to manage expenses and budgets.
 
-**Stack**
+**Tech Stack**
 
 `React` `Vite` `Bootstrap`
 
-**Features**
+**Key Features**
 
-* Expense tracking
-* Categories
-* Budgets
-* Recurring expenses
-* Accounts
-* Financial summaries
+- Income and expense tracking
+- Category management
+- Monthly budgets
+- Recurring expenses
+- Accounts and wallets
+- Financial summaries
+- Local data persistence
 
 </td>
 </tr>
 </table>
+
+---
+
+## 🎓 Academic Research
+
+### 🐖 NutriPorc | Hybrid Artificial Intelligence Architecture
+
+**Information Systems Engineering Graduation Research · 2026**
+
+Research focused on evaluating the **technical, functional and usability performance** of a hybrid artificial intelligence architecture combining **Edge AI and Cloud AI** in rural pig farming environments.
+
+**Research Focus**
+
+- Hybrid Edge AI and Cloud AI architecture
+- AI-assisted biometric weight estimation
+- Performance evaluation under real-world conditions
+- Connectivity challenges in rural environments
+- Usability and participant perception
+- Technical limitations and improvement opportunities
+
+The research explored the potential of hybrid AI architectures as decision-support tools for agricultural producers, while acknowledging the limitations of biometric estimation and the need for further validation.
 
 ---
 
@@ -205,11 +251,7 @@ Personal finance Progressive Web App focused on controlling expenses and budgets
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelomartinez7&layout=compact&hide_border=true&bg_color=0b1120&title_color=22d3ee&text_color=e2e8f0" />
 
-</div>
-
 <br>
-
-<div align="center">
 
 <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=marcelomartinez7&hide_border=true&background=0b1120&ring=22d3ee&fire=f97316&currStreakLabel=22d3ee&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" />
 
@@ -217,17 +259,7 @@ Personal finance Progressive Web App focused on controlling expenses and budgets
 
 ---
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="90%" />
-
-</div>
-
----
-
-## 🎯 Currently Working On
+## 🎯 Currently Focused On
 
 ```text
 ┌──────────────────────────────────────────────────────┐
@@ -235,8 +267,9 @@ Personal finance Progressive Web App focused on controlling expenses and budgets
 │  🚀 Building real-world applications                │
 │  ⚛️  Improving React architecture                   │
 │  🗄️  Designing better database structures           │
-│  ☁️  Exploring cloud technologies                   │
-│  🎨 Creating better user experiences                 │
+│  🤖 Exploring AI agents and integrations            │
+│  ☁️  Learning cloud technologies                    │
+│  💼 Growing as a professional developer             │
 │                                                      │
 └──────────────────────────────────────────────────────┘
 ```
@@ -271,7 +304,7 @@ Personal finance Progressive Web App focused on controlling expenses and budgets
 
 ### ☕ Coffee → 💡 Idea → 💻 Code → 🐛 Bug → 🔧 Fix → 🚀 Deploy
 
-<br>
+**Always learning. Always building.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:7c3aed&height=140&section=footer" width="100%"/>
 
