@@ -1,311 +1,125 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:06b6d4&height=200&section=header&text=BUILD.%20CREATE.%20SOLVE.&fontSize=40&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:06b6d4&height=175&section=header&text=BUILD.%20CREATE.%20SOLVE.&fontSize=36&fontColor=ffffff&fontAlignY=38" width="100%" alt="Build. Create. Solve." />
 
-# 👨‍💻 Marcelo Martínez
+# Marcelo Martínez
 
-### Information Systems Engineer · Web Developer · Technology Enthusiast
+### Information Systems Engineer · Web Developer
 
-**UNAN-Managua | Class of 2026 | Nicaragua 🇳🇮**
+Managua, Nicaragua 🇳🇮 · UNAN-Managua, Class of 2026
+
+**I build web applications that help people organize products, information and everyday tasks.**
+
+Open to **Junior Developer** and **Software Engineering** opportunities.
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=marcelomartinez7&label=Profile%20Views&color=00e5ff&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/marcelomartinez7?label=Followers&style=for-the-badge&color=7c3aed" />
+  <a href="https://amazing-peony-6ab030.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Visit my portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/marcelo-martinez-03646b241/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" />
+  </a>
+  <a href="mailto:mr5405750@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Marcelo" />
+  </a>
 </p>
 
-**Open to Junior Developer & Software Engineering Opportunities**
-
 </div>
 
----
+## 👋 About Me
 
-## ⚡ About Me
+I'm an **Information Systems Engineering graduate from UNAN-Managua**. My main tools are **React, JavaScript, Vite and Supabase**, and my projects include business catalogs, hotel information and personal finance applications.
 
-I'm an **Information Systems Engineer**, graduated from **UNAN-Managua in 2026**, passionate about software development, technology and solving real-world problems.
+I enjoy connecting responsive interfaces with authentication, APIs and relational data. My graduation research, **NutriPorc**, explored hybrid AI for rural pig farming—bringing together my interests in software and practical problems in Nicaragua.
 
-I enjoy building functional, modern and scalable applications, from intuitive user interfaces to database structures and backend integrations.
-
-Through academic research, independent learning and practical projects, I've gained experience developing web applications and exploring different technologies.
-
-I'm currently focused on expanding my technical knowledge, improving my software engineering skills and pursuing opportunities to grow as a professional developer.
-
-```javascript
-const marcelo = {
-    location: "Managua, Nicaragua 🇳🇮",
-    profession: "Information Systems Engineer",
-    university: "UNAN-Managua",
-    graduated: 2026,
-
-    focus: [
-        "Web Development",
-        "Frontend Architecture",
-        "Backend Integration",
-        "Database Design",
-        "UI/UX"
-    ],
-
-    currentlyLearning: [
-        "Advanced React",
-        "Cloud Architecture",
-        "AI Agents & Integrations",
-        "Software Engineering Best Practices"
-    ],
-
-    openTo: [
-        "Junior Developer Roles",
-        "Software Engineering Opportunities",
-        "Professional Growth"
-    ],
-
-    hobbies: [
-        "Minecraft",
-        "Coffee ☕",
-        "Building random projects at 2 AM"
-    ]
-};
-```
-
----
-
-## 🧠 What I Do
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎨 Frontend Development
-
-- React & React Native
-- Responsive web applications
-- Reusable component architecture
-- UI/UX implementation
-- Bootstrap & Tailwind CSS
-- Vite
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Backend & Databases
-
-- Node.js
-- REST API integration
-- Supabase & Firebase
-- MySQL
-- Relational database design
-- Authentication & authorization
-- Application security fundamentals
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 💻 Languages
-
-<img src="https://skillicons.dev/icons?i=js,java,html,css" />
-
-### ⚛️ Frameworks & Development
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,vite,bootstrap,tailwind" />
-
-### 🗄️ Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=mysql,supabase,firebase,gcp" />
-
-### 🔧 Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-
-</div>
-
----
+I'm looking to join a development team where I can contribute, learn from others and strengthen my engineering skills.
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🏗️ CODINSA NIC
 
-A web-based product catalog platform developed for a hardware and agroindustrial business.
+A product catalog for a hardware and agroindustrial business, connecting product discovery with quotation requests.
 
-**Tech Stack**
+- Search, categories, brands and promotions to help customers find products.
+- An administrative dashboard with authentication, image storage and WhatsApp quotation integration.
 
-`React` `Vite` `Supabase` `Bootstrap`
+**Built with:** `React` `Vite` `Supabase` `Bootstrap`
 
-**Key Features**
-
-- Product catalog and search
-- Categories and brands
-- Promotions management
-- Administrative dashboard
-- Product image storage
-- Authentication and access control
-- WhatsApp quotation integration
-
-</td>
-
-<td width="50%" valign="top">
+[Explore the portfolio demo →](https://amazing-peony-6ab030.netlify.app/demos/catalogo-industrial/)
 
 ### 🔨 Almacén Torres
 
-A modern hardware store catalog focused on product discovery and customer quotation requests.
+A hardware store catalog for browsing products and requesting quotations from a phone or desktop.
 
-**Tech Stack**
+- Product filters, promotions and interactive digital catalogs.
+- Administrative management, WhatsApp quotations and a responsive PWA experience.
 
-`React` `Vite` `Supabase` `Bootstrap`
+**Built with:** `React` `Vite` `Supabase` `Bootstrap`
 
-**Key Features**
-
-- Product browsing and filtering
-- Categories and brands
-- Promotions
-- Interactive digital catalogs
-- Administrative management
-- WhatsApp quotation integration
-- Responsive PWA experience
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🏨 Hotel Nuevo Milenio
-
-A digital platform project focused on hotel information management and improving access to guest information.
-
-**Tech Stack**
-
-`React` `PWA` `AI`
-
-**Focus**
-
-- Hotel information
-- Room descriptions
-- Services and amenities
-- Interactive user interface
-- AI information assistant
-
-</td>
-
-<td width="50%" valign="top">
+[Explore the portfolio demo →](https://amazing-peony-6ab030.netlify.app/demos/catalogo-comercial/)
 
 ### 💰 Mis Gastos
 
-A personal finance Progressive Web App designed to manage expenses and budgets.
+A personal finance PWA for keeping track of income, expenses and monthly budgets.
 
-**Tech Stack**
+- Categories, recurring expenses, accounts and financial summaries.
+- Local data persistence to keep personal records in the browser.
 
-`React` `Vite` `Bootstrap`
+**Built with:** `React` `Vite` `Bootstrap`
 
-**Key Features**
+[Explore the portfolio demo →](https://amazing-peony-6ab030.netlify.app/demos/finanzas-personales/)
 
-- Income and expense tracking
-- Category management
-- Monthly budgets
-- Recurring expenses
-- Accounts and wallets
-- Financial summaries
-- Local data persistence
+*These portfolio demos use sample data stored in the browser. The catalog demos are adapted presentations of the projects and do not connect to their original services.*
 
-</td>
-</tr>
-</table>
+### 🏨 Hotel Nuevo Milenio
 
----
+A hotel information platform project focused on helping guests explore rooms, services and amenities through an interactive interface and an AI information assistant.
 
-## 🎓 Academic Research
+**Project technologies:** `React` `PWA` `AI`
 
-### 🐖 NutriPorc | Hybrid Artificial Intelligence Architecture
+## 🎓 NutriPorc · Graduation Research
 
-**Information Systems Engineering Graduation Research · 2026**
+**Hybrid Edge AI + Cloud AI for rural pig farming · 2026**
 
-Research focused on evaluating the **technical, functional and usability performance** of a hybrid artificial intelligence architecture combining **Edge AI and Cloud AI** in rural pig farming environments.
+My research evaluated the **technical, functional and usability performance** of a hybrid AI architecture in rural environments.
 
-**Research Focus**
+- Explored AI-assisted biometric weight estimation and the division of processing between edge and cloud.
+- Examined performance under real-world conditions, connectivity constraints and participant perceptions.
+- Identified technical limitations and opportunities for further validation.
 
-- Hybrid Edge AI and Cloud AI architecture
-- AI-assisted biometric weight estimation
-- Performance evaluation under real-world conditions
-- Connectivity challenges in rural environments
-- Usability and participant perception
-- Technical limitations and improvement opportunities
+The work explored AI as a decision-support tool for agricultural producers, with particular attention to the limitations of biometric estimation.
 
-The research explored the potential of hybrid AI architectures as decision-support tools for agricultural producers, while acknowledging the limitations of biometric estimation and the need for further validation.
+## 🛠️ Technologies
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,vite,html,css,bootstrap,supabase,git&perline=8" alt="JavaScript, React, Vite, HTML, CSS, Bootstrap, Supabase and Git" />
+</p>
 
-## 📊 GitHub Analytics
+| Area | Technologies |
+| --- | --- |
+| Frontend | JavaScript, React, HTML, CSS, Vite, Bootstrap, Tailwind CSS |
+| Backend & data | Node.js, REST API integration, Supabase, Firebase, MySQL |
+| Tools | Git, GitHub, VS Code, Figma |
+| Additional experience | Java, React Native |
 
-<div align="center">
+**Currently learning:** React architecture, cloud fundamentals, AI agents and integrations, and software engineering best practices.
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=marcelomartinez7&show_icons=true&hide_border=true&bg_color=0b1120&title_color=22d3ee&icon_color=a78bfa&text_color=e2e8f0&ring_color=22d3ee" />
+## 🤝 Let's Connect
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelomartinez7&layout=compact&hide_border=true&bg_color=0b1120&title_color=22d3ee&text_color=e2e8f0" />
+Have a junior developer opening or a web project in mind? I'd be glad to hear about it.
 
-<br>
+**[Email](mailto:mr5405750@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marcelo-martinez-03646b241/) · [Portfolio](https://amazing-peony-6ab030.netlify.app/)**
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=marcelomartinez7&hide_border=true&background=0b1120&ring=22d3ee&fire=f97316&currStreakLabel=22d3ee&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" />
-
-</div>
-
----
-
-## 🎯 Currently Focused On
-
-```text
-┌──────────────────────────────────────────────────────┐
-│                                                      │
-│  🚀 Building real-world applications                │
-│  ⚛️  Improving React architecture                   │
-│  🗄️  Designing better database structures           │
-│  🤖 Exploring AI agents and integrations            │
-│  ☁️  Learning cloud technologies                    │
-│  💼 Growing as a professional developer             │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-```
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="mailto:mr5405750@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://twitter.com/not_is_marseloo">
-<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-
-<a href="https://instagram.com/marcelo_m4rtinezzzz">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="https://www.youtube.com/c/marceloenriquemartinezrocha">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
-
-</div>
+You can also find me on [X](https://twitter.com/not_is_marseloo), [Instagram](https://instagram.com/marcelo_m4rtinezzzz) and [YouTube](https://www.youtube.com/c/marceloenriquemartinezrocha).
 
 ---
 
 <div align="center">
 
-### ☕ Coffee → 💡 Idea → 💻 Code → 🐛 Bug → 🔧 Fix → 🚀 Deploy
+Minecraft, coffee ☕ and the occasional project at 2 AM.
 
 **Always learning. Always building.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:7c3aed&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:7c3aed&height=110&section=footer" width="100%" alt="" />
 
 </div>
